@@ -79,7 +79,7 @@ Existing registries and lists of MCP servers:
 MCP related tools: 
 - [Paper2Agent](https://github.com/jmiao24/Paper2Agent) - A multi-agent system that auto-generates an MCP server from a paper's codebase by executing its tutorials and extracting the workflows as validated, parameterised tools. [Nature paper](https://doi.org/10.1038/s41586-026-11044-y)
 - [BioinfoMCP](https://github.com/florensiawidjaja/BioinfoMCP) - Not strictly an MCP, a converter that auto-generates MCP servers from existing tool documentation, plus a benchmark of the converted tools. Preprint available [here](https://arxiv.org/abs/2510.02139)
-- [Labweave MCP](https://github.com/founden-bot/labweave-mcp) - Keyless hosted MCP server (`co.labweave/find-a-lab` in Official MCP Registry) and MIT Python CLI (`pip install labweave`) connecting life-science AI agents to published US/EU university core facility prices across 44 assays, 226 commercial CROs, and wet-lab validation planning ([Zenodo DOI](https://doi.org/10.5281/zenodo.25647998)).
+- [Labweave MCP](https://github.com/founden-bot/labweave-mcp) - Hosted MCP server and Python client (`pip install labweave`), no key needed, that let an agent look up what US and European core facilities and contract labs publish for 44 experiment types (prices, turnaround, accepted samples), so a computational result can be followed by a wet-lab plan with real numbers. Data under CC BY 4.0 on [Zenodo](https://doi.org/10.5281/zenodo.25647998).
 
 
 ## AI Scientist and Research Agent Systems
